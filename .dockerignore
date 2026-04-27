@@ -1,0 +1,9 @@
+.git
+.gitignore
+
+bin
+logs
+tests
+.zed
+
+docker-compose*.yml

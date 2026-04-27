@@ -1,0 +1,12 @@
+services:
+  queue:
+    build: .
+    container_name: service
+    restart: always
+    environment:
+      LOGFLAGS: longfile
+    volumes:
+      - ./logs:/app/logs
+    ports:
+      - "8010:8010"
+    command: ["/app/apigateway", "--port=8010", "--logdir=logs", "--logfile=api.log", "--loglevel=debug"]

@@ -1,0 +1,10 @@
+#temp
+*~
+.zed
+*.log
+config/local*
+.env.dev
+Dockerfile.env
+bin
+logs
+tests/__*
